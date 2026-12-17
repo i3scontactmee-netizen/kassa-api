@@ -1,0 +1,13 @@
+{
+  "name": "kassa-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/ensure-db.mjs --deploy",
+    "deploy": "node scripts/ensure-db.mjs --deploy",
+    "codes": "node scripts/new-codes.mjs",
+    "import-codes": "node scripts/import-codes.mjs",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
