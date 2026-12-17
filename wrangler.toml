@@ -3,12 +3,10 @@ main = "src/index.js"
 compatibility_date = "2024-11-01"
 
 [vars]
-# Adresse(s) du site autorisées à appeler l'API (séparées par des virgules, sans « / » final)
-ALLOWED_ORIGIN = "https://i3scontactmee-netizen.github.io"
-# Nombre maximum d'appareils par boutique
+ALLOWED_ORIGIN = "https://workers.dev,https://github.io"
 MAX_DEVICES = "8"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "kassa-db"
-database_id = "REMPLI_AUTOMATIQUEMENT"   # remplacé par scripts/ensure-db.mjs
+database_id = "e5afa2eb-b185-44c6-89b8-c187e93fefae"
